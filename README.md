@@ -8,6 +8,7 @@ Desarrollo aplicaciones web con **C# / .NET** en el backend y **Angular** en el 
 
 | Proyecto | Qué es | Stack | |
 |---|---|---|---|
+| [**TerraNova Marketplace**](https://github.com/mattiasribera/TerraNova-Marketplace) | Portal de anuncios inmobiliarios: catálogo con mapa, consultas, planes pagos y verificación de anunciantes con documentos privados y marca de agua. | ASP.NET Core 10 · EF Core · SQL Server · Angular 21 SSR | [Demo](https://terranova-marketplace.vercel.app) |
 | [**Plataforma Turismo Samaipata**](https://github.com/mattiasribera/plataforma-turismo-samaipata) | Portal turístico: atractivos en mapa, servicios, reseñas moderadas y panel de administración. | .NET 8 · Clean Architecture · CQRS · PostGIS · Next.js · React | [Demo](https://samaipata-demo.vercel.app) |
 | [**Plataforma Sistemas UPDS**](https://github.com/mattiasribera/plataforma-sistemas-upds) | Plataforma interna del área de Sistemas: soporte técnico, laboratorios, horarios y auxiliares. | Angular · FastAPI · PostgreSQL · PWA | [Demo](https://soporte-tecnico-demo.vercel.app) |
 | [**KernelCrew**](https://github.com/mattiasribera/KernelCrew) | Plataforma de cursos con créditos, moderación de contenido y certificados. Proyecto en equipo. | Angular · Laravel · Sanctum | [Demo](https://kernelcrew-demo.vercel.app) |

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2f33"/><stop offset="1" stop-color="#134e4a"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#g)"/>
+<g opacity="0.32" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"><path d="M620 210 v-90 M650 210 v-120 M680 210 v-110 M710 210 v-85"/><path d="M590 170 q10 -30 30 -20"/><path d="M600 210 q60 40 130 0"/></g>
+<rect x="48" y="190" width="56" height="6" rx="3" fill="#5eead4"/>
+<text x="48" y="262" font-size="52" font-weight="700" fill="#ffffff" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">SignBridge</text>
+<g transform="translate(48,392)"><rect width="160" height="40" rx="20" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="80.0" y="26" text-anchor="middle" font-size="18" fill="#ffffff" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">.NET 10 MAUI</text></g><g transform="translate(220,392)"><rect width="72" height="40" rx="20" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="36.0" y="26" text-anchor="middle" font-size="18" fill="#ffffff" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">ONNX</text></g><g transform="translate(304,392)"><rect width="215" height="40" rx="20" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="107.5" y="26" text-anchor="middle" font-size="18" fill="#ffffff" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">Android · Windows</text></g>
+</svg>

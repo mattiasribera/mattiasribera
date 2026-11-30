@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+<rect width="1200" height="220" rx="18" fill="#f4f6f8"/>
+<g opacity="0.55" stroke="#1f6f4a" stroke-width="2" fill="none"><path d="M880 40 h120 v40 h80 M900 180 h60 v-50 h140 M1020 120 h120"/><circle cx="1000" cy="40" r="5" fill="#1f6f4a"/><circle cx="1080" cy="80" r="5" fill="#1f6f4a"/><circle cx="960" cy="130" r="5" fill="#1f6f4a"/><circle cx="1140" cy="120" r="5" fill="#1f6f4a"/><circle cx="1100" cy="180" r="5" fill="#1f6f4a"/></g>
+<text x="56" y="104" font-size="54" font-weight="700" fill="#1c2420" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">Mattias Ribera</text>
+<text x="58" y="150" font-size="24" fill="#55615b" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">C# / .NET · Angular · SQL Server — aplicaciones web con demo en vivo</text>
+<rect x="58" y="172" width="64" height="5" rx="2.5" fill="#1f6f4a"/>
+</svg>

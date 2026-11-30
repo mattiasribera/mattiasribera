@@ -1,6 +1,6 @@
 ## Hola, soy Mattias Ribera
 
-Desarrollador **Full Stack**. Trabajo sobre todo con **C# / .NET** en el backend y **Angular** en el frontend, con SQL Server y PostgreSQL. Me interesa el código mantenible: arquitectura por capas, pruebas automatizadas y despliegues reproducibles.
+Desarrollo aplicaciones web con **C# / .NET** en el backend y **Angular** en el frontend, sobre SQL Server y PostgreSQL. Me interesa el código mantenible: arquitectura por capas, pruebas automatizadas y despliegues reproducibles.
 
 ---
 
